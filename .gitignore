@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境（本机专属，绝不提交）
+.venv/
+venv/
+env/
+
+# 打包与可编辑安装产物
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 测试、lint、类型检查的缓存与报告
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# 环境变量与密钥（模板除外）
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# 编辑器与操作系统
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+logs/
+
+# WorkBuddy 本地工具元数据
+.workbuddy/
+
+# VCR 录制回放数据（T4.8 用，体积大，按需提交）
+# cassettes/*.yaml
